@@ -1,0 +1,88 @@
+{
+  "headline": {
+    "stockout_events": 4045,
+    "fixable_events": 3019,
+    "fixable_share": 0.7463535228677379,
+    "months_covered": "Jan 2016 \u2013 Sep 2019",
+    "latest_month": "Sep 2019",
+    "expiry_risk_lines": 72,
+    "expiry_risk_units_excess": 11486,
+    "dead_stock_lines": 121,
+    "dead_stock_units": 6508,
+    "by_year": [
+      {
+        "date": 2016,
+        "stockouts": 771,
+        "fixable": 565
+      },
+      {
+        "date": 2017,
+        "stockouts": 1022,
+        "fixable": 765
+      },
+      {
+        "date": 2018,
+        "stockouts": 1076,
+        "fixable": 889
+      },
+      {
+        "date": 2019,
+        "stockouts": 1176,
+        "fixable": 800
+      }
+    ]
+  },
+  "forecast_eval": [
+    {
+      "method": "ShelfLife (LightGBM + AMC ensemble)",
+      "wape": 0.43211936835867637,
+      "mae": 22.2102637698325,
+      "bias": -0.13555089546617036
+    },
+    {
+      "method": "eLMIS average monthly consumption",
+      "wape": 0.49720227762874125,
+      "mae": 25.555424129773574,
+      "bias": -0.08475027615590974
+    },
+    {
+      "method": "3-month moving average",
+      "wape": 0.4965299694913471,
+      "mae": 25.520868536667795,
+      "bias": -0.08428179738046394
+    },
+    {
+      "method": "Same as last month",
+      "wape": 0.6361514386407869,
+      "mae": 32.69719499831024,
+      "bias": -0.058545052864131295
+    }
+  ],
+  "forecast_test_window": "forecast origins Jan\u2013Jun 2019 (3-month totals, Feb\u2013Sep 2019), model trained only on data up to Dec 2018",
+  "replay": {
+    "origins": "Jan 2019 \u2013 Jun 2019",
+    "settings": {
+      "max_km": 150.0,
+      "donor_keep_months": 9.0,
+      "min_units": 1
+    },
+    "transfers": 1185,
+    "units_moved": 16287,
+    "idle_units_moved": 14121,
+    "stockout_months_at_receivers": 457,
+    "prevented_months": 341,
+    "caused_months": 60,
+    "receivers_evaluated": 971,
+    "donors_evaluated": 514,
+    "receiver_stockout_rate": 0.31875967928540866,
+    "base_stockout_rate": 0.2659901157870664,
+    "donor_safe_rate": 0.9138832265706953,
+    "median_km": 40.3
+  },
+  "data": {
+    "sites": 156,
+    "products": 11,
+    "rows": 38842,
+    "source": "USAID Intelligent Forecasting Challenge \u2013 C\u00f4te d'Ivoire eLMIS extract, Jan 2016 \u2013 Sep 2019"
+  }
+}

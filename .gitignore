@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.ipynb_checkpoints/
+.claude/
+.streamlit/secrets.toml
+*.log
+.DS_Store
+Thumbs.db
+*.mp4
+*.mov
+*.mkv
