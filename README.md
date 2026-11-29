@@ -6,7 +6,7 @@ In public health systems, one clinic can have medicine expiring on its shelf whi
 
 ShelfLife forecasts how much each clinic will use, finds the clinics holding stock they won't use and the clinics about to run out, then plans the shortest transfers between them. Each transfer becomes a one-line instruction, in French or English, that a district pharmacist can forward on WhatsApp.
 
-> **Live app:** _add your Streamlit link here_ · **Demo video:** _add link_
+> **Live app:** https://shelflife-ai.streamlit.app/ · **Code:** https://github.com/DANIFYCEO/shelflife
 
 ## What we found (real data, no simulation)
 
